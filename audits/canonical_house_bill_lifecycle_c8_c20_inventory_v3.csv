@@ -1,0 +1,14 @@
+congress,source_period,source_dataset,n_bills,n_unique_bills,n_first_stage,n_second_read,n_third_read,n_became_law,n_chronology_issues,earliest_filing,latest_filing
+8,C8_C14,canonical_house_bill_plus_validated_lifecycle,3216,3216,3213,15,11,0,5,1987-07-23,1992-01-29
+9,C8_C14,canonical_house_bill_plus_validated_lifecycle,14602,14602,14600,924,868,0,22,1992-07-01,1995-05-25
+10,C8_C14,canonical_house_bill_plus_validated_lifecycle,10545,10545,10545,1152,1096,0,7,1995-06-30,1998-04-22
+11,C8_C14,canonical_house_bill_plus_validated_lifecycle,12929,12929,12929,1155,1129,0,16,1998-07-01,2001-06-07
+12,C8_C14,canonical_house_bill_plus_validated_lifecycle,6683,6683,6681,1158,1115,0,11,2001-07-02,2004-03-11
+13,C8_C14,canonical_house_bill_plus_validated_lifecycle,6031,6031,6029,1117,1091,0,13,2004-07-01,2007-06-06
+14,C8_C14,canonical_house_bill_plus_validated_lifecycle,7129,7129,7116,1557,1515,0,5606,2007-07-02,2010-01-27
+15,C15_C20,ph_bill_house_milestone_analysis,3760,3760,3745,669,659,2,1,2010-07-01,2013-06-06
+16,C15_C20,ph_bill_house_milestone_analysis,3549,3549,3546,425,422,168,0,2013-07-01,2016-06-13
+17,C15_C20,ph_bill_house_milestone_analysis,5158,5158,5158,674,670,297,1,2016-06-30,2019-02-07
+18,C15_C20,ph_bill_house_milestone_analysis,6474,6474,6474,708,696,256,0,2019-07-01,2022-03-16
+19,C15_C20,ph_bill_house_milestone_analysis,6260,6260,6260,726,706,233,1,2022-06-30,2025-06-11
+20,C15_C20,ph_bill_house_milestone_analysis,10097,10097,9698,246,242,7,2,2025-06-30,2026-07-16

@@ -1,0 +1,7 @@
+metric,value
+source_rows,61095
+unique_canonical_bill_keys,61095
+duplicate_canonical_bill_keys,0
+missing_canonical_bill_keys,0
+min_congress,8
+max_congress,14

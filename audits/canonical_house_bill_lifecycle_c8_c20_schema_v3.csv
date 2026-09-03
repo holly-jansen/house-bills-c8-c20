@@ -1,0 +1,59 @@
+column,description
+canonical_bill_key,Stable cross-period key in the form Congress_HB#####.
+congress,Numbered Congress.
+normalized_hb_bill_id,"Normalized House bill ID, e.g. HB00065."
+bill_number,Numeric House bill number.
+date_filed_harmonized,Harmonized House filing date.
+date_first_stage_harmonized,First recorded House processing-stage date.
+date_first_stage_definition,Source-specific definition of the first-stage date.
+date_first_stage_source,Source or recovery method for first-stage date.
+date_house_urgent_harmonized,House urgency date where available.
+date_house_second_read_harmonized,House second-reading approval date where available.
+date_house_third_read_harmonized,House third-reading approval date where available.
+date_house_to_senate_transmission_harmonized,House-to-Senate transmission date where available.
+date_senate_receipt_harmonized,Senate receipt date where available.
+date_enactment_harmonized,Enactment/Republic Act date where available.
+title_harmonized,House bill title where available.
+author_harmonized,Canonical principal author where available.
+primary_committee_harmonized,Primary House referral committee.
+secondary_committee_harmonized,Secondary House committee where available.
+third_committee_harmonized,Third House committee where available.
+committee_report_no_harmonized,House committee report number where available.
+submitting_committees_harmonized,Committees submitting report where available.
+committee_actions_harmonized,Preserved House committee action text where available.
+status_text_harmonized_final,Harmonized House bill status text.
+republic_act_no_harmonized,Republic Act number where available.
+related_bill_no_harmonized,Related House bill number where available.
+senate_bill_no_harmonized,Senate bill counterpart where available.
+mother_bill_status_harmonized,Mother-bill status where available.
+substituted_by_harmonized,House substitution destination where available.
+significance_harmonized,National/local bill significance where available.
+reached_house_first_stage,First recorded House processing stage observed.
+reached_house_second_read,Second-reading date observed.
+reached_house_third_read,Third-reading date observed.
+first_stage_chronology_issue,First-stage date occurs before filing date.
+house_chronology_issue,Any retained or derived chronology issue.
+second_to_third_duration_eligible,Second and third dates observed in nonnegative order.
+house_third_read_chronology_valid,Third-reading chronology valid where assessable.
+chronology_requires_review,Source pipeline marks chronology for review.
+became_law_harmonized,Enactment indicator as available from source.
+outcome_harmonized,Outcome label where available.
+first_read_source_detail,Detailed source/method for first-reading date.
+second_read_source_detail,Detailed source/method for second-reading date.
+third_read_source_detail,Detailed source/method for third-reading date.
+third_read_recovery_method,Third-reading recovery method where applicable.
+third_read_recovery_source,Third-reading recovery source where applicable.
+third_read_observability,Third-reading observability classification where available.
+third_read_expected,Third reading expected given lifecycle evidence where available.
+third_read_observed,Third reading observed.
+third_read_unresolved_expected,Third reading expected but unresolved where available.
+c8_c14_lifecycle_matched,C8–C14 universe bill matched to validated lifecycle supplement.
+source_period,Source Congress range.
+source_dataset,Source dataset label.
+source_file_base,Base source file path.
+source_file_lifecycle,Lifecycle source file path where applicable.
+source_file_base_sha256,SHA-256 checksum of base source file.
+source_file_lifecycle_sha256,SHA-256 checksum of lifecycle source file where applicable.
+source_type,Source/provenance classification.
+source_repository,Repository source where applicable.
+source_git_commit,Git commit where applicable.

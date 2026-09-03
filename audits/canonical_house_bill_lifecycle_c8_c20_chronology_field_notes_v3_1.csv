@@ -1,0 +1,11 @@
+field,meaning
+house_chronology_issue_v3_original,Original v3 composite field; do not use for timing exclusions because it conflated source metadata with direct date-order checks.
+source_chronology_requires_review,Source-pipeline review flag; preserve as metadata and do not treat as a direct timestamp-order error.
+source_third_read_chronology_valid,Source third-reading recovery/validation flag; preserve as metadata and do not treat as a direct timestamp-order error without source-specific interpretation.
+first_stage_before_filing,Direct timestamp check: first stage occurs before filing.
+second_read_before_first_stage,Direct timestamp check: second reading occurs before first stage.
+third_read_before_second_read,Direct timestamp check: third reading occurs before second reading.
+third_read_before_first_stage,Direct timestamp check: third reading occurs before first stage.
+any_direct_date_order_violation,True when any direct timestamp-order check is violated.
+house_chronology_issue,"Corrected v3.1 chronology indicator, equivalent to any_direct_date_order_violation."
+timing_analysis_date_order_eligible,True when no direct timestamp-order violation is present.

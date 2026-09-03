@@ -1,0 +1,10 @@
+metric,value
+c8_c14_base_rows,61135
+c8_c14_lifecycle_rows,61095
+c8_c14_lifecycle_matched_rows,61095
+c8_c14_lifecycle_unmatched_rows,40
+c15_c20_rows,35298
+combined_rows,96433
+combined_unique_canonical_bill_keys,96433
+combined_duplicate_canonical_bill_keys,0
+combined_missing_canonical_bill_keys,0

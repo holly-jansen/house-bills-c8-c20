@@ -1,0 +1,40 @@
+column,description
+canonical_bill_key,Stable cross-period House-bill identifier: Congress + HB number.
+congress,Numbered Congress.
+normalized_hb_bill_id,"Normalized House bill identifier, e.g. HB00065."
+bill_number,Numeric component of the House bill identifier.
+date_filed_harmonized,Harmonized filing date; source-specific raw field retained in provenance documentation.
+date_first_stage_harmonized,First recorded House processing-stage date.
+date_first_stage_definition,Meaning of date_first_stage_harmonized for this source period.
+date_first_stage_raw_label,Original raw source field label supplying the first-stage date.
+date_house_urgent_harmonized,"House urgency date, available in C15–C20 source only."
+date_house_second_read_harmonized,"House second-reading approval date, available in C15–C20 source only."
+date_house_third_read_harmonized,"House third-reading approval date, available in C15–C20 source only."
+date_ra_harmonized,Republic Act date where available.
+title_harmonized,Canonical/full House bill title where available.
+author_harmonized,Canonical House bill author field where available.
+primary_committee_harmonized,Primary House committee/referral field.
+secondary_committee_harmonized,Secondary House committee/referral field where available.
+third_committee_harmonized,Third House committee/referral field where available.
+committee_report_no_harmonized,Committee report number where available.
+submitting_committees_harmonized,Committees submitting the report where available.
+committee_actions_harmonized,Source-preserved committee-action text where available.
+status_text_harmonized,House status/remarks text.
+republic_act_no_harmonized,Republic Act number where available.
+related_bill_no_harmonized,Related House bill number where available.
+senate_bill_no_harmonized,Senate bill counterpart where available.
+mother_bill_status_harmonized,Mother-bill status where available.
+substituted_by_harmonized,House substitute destination where available.
+significance_harmonized,National/local bill significance where available.
+reached_house_first_stage,Whether a first House processing-stage date is available.
+reached_house_second_read,Whether a second-reading approval date is available.
+reached_house_third_read,Whether a third-reading approval date is available.
+first_stage_chronology_issue,Whether first-stage date precedes filing date.
+house_chronology_issue,Any retained/derived House chronology flag.
+source_period,Congress-range source layer.
+source_dataset,Source dataset label.
+source_file,Copied input file used for this record.
+source_file_sha256,SHA-256 checksum of copied input file.
+source_repository,"Source repository, when applicable."
+source_git_commit,"Source Git commit, when applicable."
+source_type,Description of source type/provenance.

@@ -1,0 +1,10 @@
+metric,value
+c8_c14_rows,61135
+c15_c20_rows,35298
+combined_rows,96433
+combined_unique_canonical_bill_keys,96433
+combined_duplicate_canonical_bill_keys,0
+c8_c14_invalid_bill_numbers,0
+c15_c20_invalid_bill_numbers,0
+c8_c14_first_stage_before_filing,25
+c15_c20_first_stage_before_filing,5

@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large raw and derived data files
+input/*.csv
+derived/*.csv
+
+# Keep small audit CSVs, unless manually excluded
+!audits/*.csv
+
+# Temporary editor files
+*.swp
+*.swo
+*~

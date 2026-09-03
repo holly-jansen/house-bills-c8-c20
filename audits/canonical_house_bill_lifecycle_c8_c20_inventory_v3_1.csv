@@ -1,0 +1,14 @@
+congress,source_period,source_dataset,n_bills,n_first_stage,n_second_read,n_third_read,n_direct_date_order_violations,n_source_review_flags,n_invalid_filed_to_first,n_invalid_first_to_second,n_invalid_second_to_third
+8,C8_C14,canonical_house_bill_plus_validated_lifecycle,3216,3213,15,11,5,0,5,0,0
+9,C8_C14,canonical_house_bill_plus_validated_lifecycle,14602,14600,924,868,22,0,22,0,0
+10,C8_C14,canonical_house_bill_plus_validated_lifecycle,10545,10545,1152,1096,7,0,7,0,0
+11,C8_C14,canonical_house_bill_plus_validated_lifecycle,12929,12929,1155,1129,18,0,16,2,0
+12,C8_C14,canonical_house_bill_plus_validated_lifecycle,6683,6681,1158,1115,13,0,11,2,0
+13,C8_C14,canonical_house_bill_plus_validated_lifecycle,6031,6029,1117,1091,14,0,13,1,0
+14,C8_C14,canonical_house_bill_plus_validated_lifecycle,7129,7116,1557,1515,8,0,7,0,1
+15,C15_C20,ph_bill_house_milestone_analysis,3760,3745,669,659,1,1,1,0,0
+16,C15_C20,ph_bill_house_milestone_analysis,3549,3546,425,422,0,0,0,0,0
+17,C15_C20,ph_bill_house_milestone_analysis,5158,5158,674,670,1,1,1,0,0
+18,C15_C20,ph_bill_house_milestone_analysis,6474,6474,708,696,0,0,0,0,0
+19,C15_C20,ph_bill_house_milestone_analysis,6260,6260,726,706,1,1,1,0,0
+20,C15_C20,ph_bill_house_milestone_analysis,10097,9698,246,242,2,2,2,0,0
